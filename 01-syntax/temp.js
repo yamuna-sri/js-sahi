@@ -1,0 +1,13 @@
+const cF = (c) => (c * 9) / 5 + 32;
+const fC = (f) => ((f - 32) * 5) / 9;
+const cK = (c) => c + 273.15;
+const kC = (k) => k - 273.15;
+const fK = (f) => cK(fC(f));
+const kF = (k) => cF(kC(k));
+console.log("0 C in F:", cF(0));
+console.log("100 C in F:", cF(100));
+console.log("212 F in C:", fC(212));
+console.log("0 C in K:", cK(0));
+console.log("0 K in C:", kC(0));
+console.log("32 F in K:", fK(32));
+console.log("273.15 K in F:", kF(273.15));
